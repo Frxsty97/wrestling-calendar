@@ -121,6 +121,11 @@ def classify(name: str) -> str:
     return "special"
 
 
+def camel(d: dict) -> dict:
+    """AEW's API uses snake_case; the page payload uses camelCase. Accept both."""
+    return {re.sub(r"_([a-z])", lambda m: m.group(1).upper(), k): v for k, v in d.items()}
+
+
 def aew_events() -> list[dict]:
     rows, page, last = [], 1, 1
     try:
@@ -135,9 +140,11 @@ def aew_events() -> list[dict]:
     except (RuntimeError, ValueError, KeyError, AttributeError) as e:
         print(f"  AEW API failed ({e}); falling back to the events page", file=sys.stderr)
         rows = parse_aew_page(fetch("https://www.allelitewrestling.com/aew-events"))
+    if rows:
+        print(f"  AEW fields: {sorted(rows[0])}")
     out = []
-    for r in rows:
-        loc = r.get("location") or {}
+    for r in map(camel, rows):
+        loc = camel(r.get("location") or {})
         if not r.get("eventStartAt"):
             continue
         start = datetime.fromisoformat(r["eventStartAt"].replace("Z", "+00:00")).astimezone(UTC)

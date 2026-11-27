@@ -140,10 +140,26 @@ def aew_events() -> list[dict]:
     except (RuntimeError, ValueError, KeyError, AttributeError) as e:
         print(f"  AEW API failed ({e}); falling back to the events page", file=sys.stderr)
         rows = parse_aew_page(fetch("https://www.allelitewrestling.com/aew-events"))
-    if rows:
-        print(f"  AEW fields: {sorted(rows[0])}")
+    rows = [camel(r) for r in rows]
+    venues = {}
+    try:
+        for r in parse_aew_page(fetch("https://www.allelitewrestling.com/aew-events")):
+            if r.get("location"):
+                venues[str(r["id"])] = r["location"]
+    except (RuntimeError, ValueError, KeyError, AttributeError, StopIteration) as e:
+        print(f"  couldn't read venues from the events page ({e})", file=sys.stderr)
+    for r in rows:
+        if not r.get("location") and str(r["id"]) not in venues:
+            try:
+                detail = json.loads(fetch(f"https://www.allelitewrestling.com/api/events/{r['id']}"))
+                detail = camel(detail.get("data", detail))
+                if isinstance(detail.get("location"), dict):
+                    venues[str(r["id"])] = detail["location"]
+            except (RuntimeError, ValueError, KeyError, AttributeError):
+                pass
+        r.setdefault("location", venues.get(str(r["id"])))
     out = []
-    for r in map(camel, rows):
+    for r in rows:
         loc = camel(r.get("location") or {})
         if not r.get("eventStartAt"):
             continue
@@ -283,7 +299,7 @@ def timing(ev: dict):
             "Usual weekly slot (generated, not from an official listing) - check for schedule changes."
     if not ev.get("time_known", True):
         return None
-    if ev["kind"] == "tv" and ev["tz"].startswith("America/") and ev["location"]:
+    if ev["kind"] == "tv" and ev["tz"].startswith("America/"):
         for rule in CONFIG["tv_slots"]:
             listed = start.astimezone(ET)
             if rule["match"].lower() in ev["name"].lower() and listed.weekday() == rule["weekday"]:

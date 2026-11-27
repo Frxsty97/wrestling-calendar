@@ -10,10 +10,15 @@ import build
 
 AEW_HTML = gzip.decompress((HERE / "fixtures/aew-events.html.gz").read_bytes()).decode()
 WWE_HTML = gzip.decompress((HERE / "fixtures/wwe-events.html.gz").read_bytes()).decode()
-API = {"data": build.parse_aew_page(AEW_HTML), "meta": {"lastPage": 1}}
+import re as _re
+def _snake(d):
+    return {_re.sub(r"([A-Z])", lambda m: "_" + m.group(1).lower(), k): v for k, v in d.items() if k != "location"}
+API = {"data": [_snake(r) for r in build.parse_aew_page(AEW_HTML)], "meta": {"lastPage": 1}}
 
 
 def fake_fetch(url, api_ok=True):
+    if _re.search(r"api/events/\d+", url):
+        raise RuntimeError("no detail endpoint in test")
     if "allelitewrestling.com/api/events" in url:
         if not api_ok:
             raise RuntimeError("api down")
@@ -65,6 +70,8 @@ assert "DTSTART:20261128T223000Z" in event(ics, "WWE Survivor Series: WarGames")
 assert "DTSTART:20270118T193000Z" in ics
 # AEW PPV with real UTC time from AEW: Worlds End 6pm CT = 00:00Z
 assert "DTSTART:20261220T000000Z" in event(ics, "AEW: Worlds End")
+# AEW venues come through even though the API leaves them out
+assert "Sames Auto Arena" in ics
 # TBA time -> all-day
 assert "DTSTART;VALUE=DATE:20270113" in ics
 # One-off Friday Dynamite keeps its listed time (3:30pm ET)

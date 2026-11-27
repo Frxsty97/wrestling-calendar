@@ -58,6 +58,10 @@ def fetch(params: str) -> str:
                 r.encoding = r.encoding or "utf-8"
                 return r.text
             print(f"  HTTP {r.status_code} for {url}", file=sys.stderr)
+            print(f"    headers: {dict(r.headers)}", file=sys.stderr)
+            print(f"    history: {[(h.status_code, h.headers.get('Location')) for h in r.history]}", file=sys.stderr)
+            print(f"    cookies: {_session.cookies.get_dict()}", file=sys.stderr)
+            print(f"    body: {r.text[:600]!r}", file=sys.stderr)
         except requests.RequestException as e:
             print(f"  error for {url}: {e}", file=sys.stderr)
         time.sleep(5 * (attempt + 1))

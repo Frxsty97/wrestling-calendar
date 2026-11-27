@@ -1,0 +1,28 @@
+{
+  "promotions": {
+    "WWE": 1,
+    "AEW": 2287
+  },
+  "include_types": [
+    "TV-Show",
+    "Premium Live Event",
+    "Pay Per View",
+    "Online Stream",
+    "Event"
+  ],
+  "keep_past_days": 60,
+  "default_times": {
+    "_comment": "Start times in US Eastern time for shows in the USA or Canada. Anything else becomes an all-day event. First match on the event name wins.",
+    "rules": [
+      {"match": "Monday Night RAW", "start": "20:00", "hours": 3},
+      {"match": "SmackDown", "start": "20:00", "hours": 2},
+      {"match": "NXT", "start": "20:00", "hours": 2, "type": "TV-Show"},
+      {"match": "Dynamite", "start": "20:00", "hours": 2},
+      {"match": "Collision", "start": "20:00", "hours": 2}
+    ]
+  },
+  "overrides": {
+    "_comment": "Set a start time for a specific event. Key = text in the event name, start = local UK time (YYYY-MM-DD HH:MM), hours = length. Example below.",
+    "_example: WWE Royal Rumble 2027": {"start_uk": "2027-02-07 00:00", "hours": 4}
+  }
+}

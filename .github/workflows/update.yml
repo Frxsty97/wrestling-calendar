@@ -1,0 +1,36 @@
+name: Update calendar
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # every day, ~05:17 UTC
+  workflow_dispatch:        # "Run workflow" button
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-calendar
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4
+      - run: python tests/test_build.py
+      - run: python build.py
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs data
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update calendar $(date -u +%F)"
+            git push
+          fi

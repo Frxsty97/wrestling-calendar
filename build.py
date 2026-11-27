@@ -125,11 +125,14 @@ def aew_events() -> list[dict]:
     rows, page, last = [], 1, 1
     try:
         while page <= last and page <= 10:
-            data = json.loads(fetch(f"https://www.allelitewrestling.com/api/events?page={page}"))
+            body = fetch(f"https://www.allelitewrestling.com/api/events?page={page}")
+            data = json.loads(body)
+            if not data.get("data"):
+                raise ValueError(f"no events in API response: {body[:300]!r}")
             rows += data["data"]
             last = data.get("meta", {}).get("lastPage", 1)
             page += 1
-    except (RuntimeError, ValueError, KeyError) as e:
+    except (RuntimeError, ValueError, KeyError, AttributeError) as e:
         print(f"  AEW API failed ({e}); falling back to the events page", file=sys.stderr)
         rows = parse_aew_page(fetch("https://www.allelitewrestling.com/aew-events"))
     out = []

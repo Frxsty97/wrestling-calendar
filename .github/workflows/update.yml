@@ -6,7 +6,7 @@ on:
   workflow_dispatch:        # "Run workflow" button
   push:
     branches: [main]
-    paths: ["build.py", "config.json", ".github/workflows/update.yml"]
+    paths: ["build.py", "config.json", "tests/**", ".github/workflows/update.yml"]
 
 permissions:
   contents: write

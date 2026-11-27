@@ -1,28 +1,114 @@
 {
-  "promotions": {
-    "WWE": 1,
-    "AEW": 2287
-  },
-  "include_types": [
-    "TV-Show",
-    "Premium Live Event",
-    "Pay Per View",
-    "Online Stream",
-    "Event"
+  "include_kinds": [
+    "tv",
+    "ple",
+    "special"
   ],
-  "keep_past_days": 60,
-  "default_times": {
-    "_comment": "Start times in US Eastern time for shows in the USA or Canada. Anything else becomes an all-day event. First match on the event name wins.",
-    "rules": [
-      {"match": "Monday Night RAW", "start": "20:00", "hours": 3},
-      {"match": "SmackDown", "start": "20:00", "hours": 2},
-      {"match": "NXT", "start": "20:00", "hours": 2, "type": "TV-Show"},
-      {"match": "Dynamite", "start": "20:00", "hours": 2},
-      {"match": "Collision", "start": "20:00", "hours": 2}
+  "_kinds": "tv = weekly TV, ple = premium live events / PPVs, special = other one-offs, house = house shows / live tours, other_brand = ROH and AAA. Add 'house' or 'other_brand' above to include them.",
+  "classify": {
+    "_note": "First match wins, checked top to bottom against the event name.",
+    "tv": [
+      "Monday Night RAW",
+      "Friday Night SmackDown",
+      "SmackDown x",
+      "Two Shows, One Night",
+      "Dynamite",
+      "Collision",
+      "Rampage"
+    ],
+    "house": [
+      "Live Tour",
+      "Holiday",
+      "Supershow",
+      "Road to",
+      "Live Event"
+    ],
+    "other_brand": [
+      "ROH",
+      "Ring of Honor",
+      "AAA",
+      "Lucha Libre",
+      "Guerra de Titanes"
+    ],
+    "ple": [
+      "Survivor Series",
+      "Wrestlepalooza",
+      "Royal Rumble",
+      "WrestleMania",
+      "SummerSlam",
+      "Elimination Chamber",
+      "Money in the Bank",
+      "Night of Champions",
+      "Backlash",
+      "Clash",
+      "Crown Jewel",
+      "Bad Blood",
+      "King and Queen",
+      "Stand & Deliver",
+      "Worlds End",
+      "Dynasty",
+      "Double or Nothing",
+      "All In",
+      "All Out",
+      "Full Gear",
+      "Revolution",
+      "Forbidden Door",
+      "WrestleDream",
+      "Grand Slam"
     ]
   },
+  "exclude_names": [],
+  "tv_slots": [
+    {
+      "match": "Monday Night RAW",
+      "start_et": "20:00",
+      "hours": 3,
+      "weekday": 0
+    },
+    {
+      "match": "SmackDown",
+      "start_et": "20:00",
+      "hours": 2,
+      "weekday": 4
+    },
+    {
+      "match": "Dynamite",
+      "start_et": "20:00",
+      "hours": 2,
+      "weekday": 2
+    },
+    {
+      "match": "Collision",
+      "start_et": "20:00",
+      "hours": 2,
+      "weekday": 5
+    }
+  ],
+  "default_hours": {
+    "tv": 3,
+    "ple": 4,
+    "special": 3,
+    "house": 3,
+    "other_brand": 3
+  },
+  "generated_weekly": [
+    {
+      "name": "WWE NXT",
+      "promotion": "WWE",
+      "weekday": 1,
+      "start_et": "20:00",
+      "hours": 2,
+      "weeks_ahead": 10,
+      "url": "https://www.wwe.com/shows/wwenxt"
+    }
+  ],
+  "keep_past_days": 60,
   "overrides": {
-    "_comment": "Set a start time for a specific event. Key = text in the event name, start = local UK time (YYYY-MM-DD HH:MM), hours = length. Example below.",
-    "_example: WWE Royal Rumble 2027": {"start_uk": "2027-02-07 00:00", "hours": 4}
-  }
+    "_note": "Exact UK start time for one event. Key = text in the event name.",
+    "_example: Royal Rumble": {
+      "start_uk": "2027-02-07 00:00",
+      "hours": 4
+    }
+  },
+  "_weekday": "tv_slots weekday: 0 = Monday ... 6 = Sunday. Specials on other days keep their listed time."
 }

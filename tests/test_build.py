@@ -1,54 +1,87 @@
-"""Offline test: fake Cagematch pages -> check the generated calendar."""
-import sys, re
+"""Offline test against saved copies of the real AEW and WWE pages (27 Nov 2026)."""
+import gzip, json, sys
+from datetime import datetime, timezone
 from pathlib import Path
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from unittest import mock
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent))
 import build
 
-LIST = {
- 1: [("22.12.2026","WWE Monday Night RAW #1753","Boston, Massachusetts, USA","1001"),
-     ("19.12.2026","WWE Road To Royal Rumble 2027","Hershey, Pennsylvania, USA","1002"),
-     ("12.12.2026","WWE Wrestlepalooza: Perth","Perth, Western Australia, Australien","1003"),
-     ("09.12.2026","WWE NXT #820","Orlando, Florida, USA","1004")],
- 2287: [("09.12.2026","AEW Dynamite #300","Toronto, Ontario, Canada","2001"),
-        ("27.12.2026","AEW Worlds End 2026","Atlanta, Georgia, USA","2002")],
-}
-TYPES = {"1001":"TV-Show","1002":"House Show","1003":"Premium Live Event","1004":"TV-Show","2001":"TV-Show","2002":"Pay Per View"}
+AEW_HTML = gzip.decompress((HERE / "fixtures/aew-events.html.gz").read_bytes()).decode()
+WWE_HTML = gzip.decompress((HERE / "fixtures/wwe-events.html.gz").read_bytes()).decode()
+API = {"data": build.parse_aew_page(AEW_HTML), "meta": {"lastPage": 1}}
 
-def list_html(rows):
-    trs = "".join(f'<tr class="TRow1"><td class="TCol">{i}</td><td class="TCol">{d}</td>'
-                  f'<td class="TCol"><a href="?id=8&amp;nr=1"><img src="x.gif"></a></td>'
-                  f'<td class="TCol"><a href="?id=1&amp;nr={nr}">{n}</a></td><td class="TCol">{loc}</td><td></td><td></td></tr>'
-                  for i,(d,n,loc,nr) in enumerate(rows,1))
-    return f'<table class="TBase"><tr class="THeaderRow"><td>#</td><td>Date</td><td>Promotion</td><td>Event Name</td><td>Location</td><td>Rating</td><td>Votes</td></tr>{trs}</table>'
 
-def detail_html(nr):
-    return (f'<div class="InformationBoxTable"><div class="InformationBoxRow"><div class="InformationBoxTitle">Type:</div>'
-            f'<div class="InformationBoxContents">{TYPES[nr]}</div></div><div class="InformationBoxRow">'
-            f'<div class="InformationBoxTitle">Arena:</div><div class="InformationBoxContents">Test Arena {nr}</div></div></div>')
+def fake_fetch(url, api_ok=True):
+    if "allelitewrestling.com/api/events" in url:
+        if not api_ok:
+            raise RuntimeError("api down")
+        return json.dumps(API)
+    if "allelitewrestling.com/aew-events" in url:
+        return AEW_HTML
+    if "wwe.com/events" in url:
+        return WWE_HTML
+    raise AssertionError(url)
 
-def fake_fetch(params):
-    m = re.match(r"\?id=8&nr=(\d+)&page=4&s=(\d+)", params)
-    if m:
-        return list_html(LIST[int(m.group(1))]) if m.group(2) == "0" else "<table></table>"
-    return detail_html(re.search(r"nr=(\d+)", params).group(1))
 
-build.fetch = fake_fetch
-build.CACHE_PATH = Path("/tmp/wc_test/events.json"); build.OUT_DIR = Path("/tmp/wc_test")
-build.CACHE_PATH.unlink(missing_ok=True)
-assert build.main() == 0
-ics = (build.OUT_DIR / "wrestling.ics").read_bytes().decode()
-assert "Road To" not in ics, "house show should be filtered"
-assert "SUMMARY:WWE Monday Night RAW\r\n" in ics
-assert "DTSTART:20261223T010000Z" in ics, "Raw 8pm ET = 1am UTC next day"
-assert "DTSTART;VALUE=DATE:20261212" in ics, "international PLE = all day"
-assert "DTSTART:20261210T010000Z" in ics, "Dynamite in Canada timed"
-assert "DTSTART;VALUE=DATE:20261227" in ics, "PPV all day"
-assert ics.count("BEGIN:VEVENT") == 5
+class FrozenDT(datetime):
+    @classmethod
+    def now(cls, tz=None):
+        return datetime(2026, 11, 27, 12, 0, tzinfo=timezone.utc).astimezone(tz)
+
+
+def run(tmp, api_ok=True):
+    build.CACHE_PATH = tmp / "events.json"
+    build.OUT_DIR = tmp
+    with mock.patch.object(build, "fetch", lambda u: fake_fetch(u, api_ok)), mock.patch.object(build, "datetime", FrozenDT):
+        assert build.main() == 0
+    return (tmp / "wrestling.ics").read_bytes().decode()
+
+
+def event(ics, summary):
+    for block in ics.split("BEGIN:VEVENT")[1:]:
+        if f"SUMMARY:{summary}\r\n" in block:
+            return block
+    raise AssertionError(f"missing {summary!r}")
+
+
+tmp = Path("/tmp/wc_test"); tmp.mkdir(exist_ok=True)
+for f in tmp.glob("*"): f.unlink()
+ics = run(tmp)
+
+# House shows, AAA and ROH are left out by default
+for gone in ("Holiday Live Tour", "Road to Royal Rumble", "AAA Live", "Lucha Libre", "ROH"):
+    assert gone not in ics, gone
+# Weekly TV in the US uses the 8pm ET slot (1am UK)
+assert "DTSTART:20261201T010000Z" in event(ics, "WWE Monday Night RAW")
+# AEW Dynamite in Laredo: Wed 2 Dec, 8pm ET = 01:00Z Thu
+assert "DTSTART:20261203T010000Z" in ics
+# Perth PLE: 7:30pm in Perth on 12 Dec = 11:30Z
+assert "DTSTART:20261212T113000Z" in event(ics, "WWE Wrestlepalooza: Perth")
+# Survivor Series: 4:30pm in Houston (CT) = 22:30Z
+assert "DTSTART:20261128T223000Z" in event(ics, "WWE Survivor Series: WarGames")
+# RAW in Glasgow: 7:30pm UK on 18 Jan
+assert "DTSTART:20270118T193000Z" in ics
+# AEW PPV with real UTC time from AEW: Worlds End 6pm CT = 00:00Z
+assert "DTSTART:20261220T000000Z" in event(ics, "AEW: Worlds End")
+# TBA time -> all-day
+assert "DTSTART;VALUE=DATE:20270113" in ics
+# One-off Friday Dynamite keeps its listed time (3:30pm ET)
+assert "DTSTART:20270101T203000Z" in ics
+assert "SmackDown x AAA Road to Rey de Reyes" in ics
+# Royal Rumble is in
+assert "Royal Rumble" in ics
+# Generated NXT every Tuesday 8pm ET
+assert "DTSTART:20261202T010000Z" in event(ics, "WWE NXT")
 assert all(len(l.encode()) <= 75 for l in ics.split("\r\n"))
-assert (build.OUT_DIR / "aew.ics").read_text().count("BEGIN:VEVENT") == 2
-# Second run uses the cache: no detail fetches
-calls = []
-build.fetch = lambda p: (calls.append(p), fake_fetch(p))[1]
-assert build.main() == 0
-assert not any("id=1&" in c for c in calls), calls
-print("ALL TESTS PASSED")
+n = ics.count("BEGIN:VEVENT")
+assert 30 < n < 120, n
+assert (tmp / "aew.ics").read_bytes().decode().count("BEGIN:VEVENT") >= 8
+
+# Second run is stable (no changes -> no daily commit noise)
+before = ics
+assert run(tmp) == before
+# AEW API down -> falls back to the events page
+assert "AEW: Worlds End" in run(tmp, api_ok=False)
+print(f"ALL TESTS PASSED ({n} events)")

@@ -1,6 +1,6 @@
 # Wrestling calendar (WWE + AEW)
 
-A calendar feed that updates itself every day. A GitHub Action reads the upcoming WWE and AEW events from [Cagematch](https://www.cagematch.net), then rebuilds the `.ics` files in `docs/`.
+A calendar feed that updates itself every day. A GitHub Action reads the official [WWE](https://www.wwe.com/events) and [AEW](https://www.allelitewrestling.com/aew-events) events pages, then rebuilds the `.ics` files in `docs/`.
 
 ## Subscribe
 
@@ -19,20 +19,23 @@ If a calendar app refuses the raw link, turn on GitHub Pages (Settings → Pages
 
 ## What's in it
 
-- Weekly TV: RAW, SmackDown, NXT, Dynamite and Collision
-- Premium live events, PPVs, specials and streaming shows
-- No house shows
+- **WWE:** RAW, SmackDown and premium live events from wwe.com. wwe.com doesn't list NXT's weekly show, so NXT is added every Tuesday at its usual time.
+- **AEW:** Dynamite, Collision and PPVs from allelitewrestling.com.
+- **Left out by default:** house shows and live tours, plus ROH and AAA.
 
-Shows in the USA or Canada use their usual slot (8pm US Eastern, shown in UK time). Everything else is an all-day event until you set a time. Past events stay for 60 days. If a future event disappears from Cagematch, it's dropped as cancelled.
+Times show in your own time zone. Weekly TV in the US uses its usual broadcast slot (8pm US Eastern = 1am UK). Everything else uses the time the promotion lists, which is often when doors open, so the show may start a little later. Specials on unusual days keep their listed time.
+
+Past events stay for 60 days. If a future event disappears from the official site, it's dropped as cancelled.
 
 ## Customising (`config.json`)
 
-- `include_types`: Cagematch event types to keep. Add `"House Show"` if you want them.
-- `default_times.rules`: usual start times and lengths for weekly shows.
+- `include_kinds`: add `"house"` for house shows, or `"other_brand"` for ROH and AAA.
+- `classify`: which words in an event name count as TV, house show, PPV and so on.
+- `tv_slots`: the usual broadcast times for weekly shows.
+- `generated_weekly`: shows added on a fixed weekly slot (currently NXT). Delete the entry to drop it.
 - `overrides`: set an exact UK start time for one event, for example:
   ```json
-  "WWE Royal Rumble 2027": {"start_uk": "2027-02-07 00:00", "hours": 4}
+  "Royal Rumble": {"start_uk": "2027-02-07 00:00", "hours": 4}
   ```
-- `promotions`: add another promotion by its Cagematch number (for example ROH is `122`).
 
 To update straight away, go to **Actions** → *Update calendar* → **Run workflow**.

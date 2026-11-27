@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Frxsty97//wrestling-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AEW
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:aew-31@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:AEW Dynamite: Laredo
+DTSTART:20261203T003000Z
+DTEND:20261203T033000Z
+DESCRIPTION:Weekly TV\nAEW's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.allelitewrestling.com/events/31
+URL:https://www.allelitewrestling.com/events/31
+CATEGORIES:AEW
+END:VEVENT
+BEGIN:VEVENT
+UID:aew-30@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:AEW Collision: San Antonio
+DTSTART:20261206T000000Z
+DTEND:20261206T030000Z
+DESCRIPTION:Weekly TV\nAEW's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.allelitewrestling.com/events/30
+URL:https://www.allelitewrestling.com/events/30
+CATEGORIES:AEW
+END:VEVENT
+BEGIN:VEVENT
+UID:aew-28@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:AEW Dynamite/Collision: Winter Is Coming
+DTSTART:20261210T003000Z
+DTEND:20261210T033000Z
+DESCRIPTION:Weekly TV\nAEW's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.allelitewrestling.com/events/28
+URL:https://www.allelitewrestling.com/events/28
+CATEGORIES:AEW
+END:VEVENT
+BEGIN:VEVENT
+UID:aew-38@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:AEW Dynamite/Collision: Oklahoma City
+DTSTART:20261217T003000Z
+DTEND:20261217T033000Z
+DESCRIPTION:Weekly TV\nAEW's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.allelitewrestling.com/events/38
+URL:https://www.allelitewrestling.com/events/38
+CATEGORIES:AEW
+END:VEVENT
+BEGIN:VEVENT
+UID:aew-27@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:AEW: Worlds End
+DTSTART:20261220T000000Z
+DTEND:20261220T040000Z
+DESCRIPTION:Premium live event / PPV\nAEW's listed time (often when doors o
+ pen\, so the show may start a bit later).\nhttps://www.allelitewrestling.c
+ om/events/27
+URL:https://www.allelitewrestling.com/events/27
+CATEGORIES:AEW
+END:VEVENT
+BEGIN:VEVENT
+UID:aew-26@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:AEW Dynamite/Collision: Holiday Bash
+DTSTART:20261224T013000Z
+DTEND:20261224T043000Z
+DESCRIPTION:Weekly TV\nAEW's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.allelitewrestling.com/events/26
+URL:https://www.allelitewrestling.com/events/26
+CATEGORIES:AEW
+END:VEVENT
+BEGIN:VEVENT
+UID:aew-36@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:AEW Dynamite: New Year's Smash
+DTSTART:20270101T203000Z
+DTEND:20270101T233000Z
+DESCRIPTION:Weekly TV\nAEW's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.allelitewrestling.com/events/36
+URL:https://www.allelitewrestling.com/events/36
+CATEGORIES:AEW
+END:VEVENT
+BEGIN:VEVENT
+UID:aew-37@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:AEW Collision: New Year's Smash
+DTSTART:20270103T003000Z
+DTEND:20270103T033000Z
+DESCRIPTION:Weekly TV\nAEW's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.allelitewrestling.com/events/37
+URL:https://www.allelitewrestling.com/events/37
+CATEGORIES:AEW
+END:VEVENT
+BEGIN:VEVENT
+UID:aew-39@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:AEW Dynamite: Cedar Park
+DTSTART:20270107T003000Z
+DTEND:20270107T033000Z
+DESCRIPTION:Weekly TV\nAEW's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.allelitewrestling.com/events/39
+URL:https://www.allelitewrestling.com/events/39
+CATEGORIES:AEW
+END:VEVENT
+BEGIN:VEVENT
+UID:aew-40@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:AEW Collision: Arlington
+DTSTART:20270110T003000Z
+DTEND:20270110T033000Z
+DESCRIPTION:Weekly TV\nAEW's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.allelitewrestling.com/events/40
+URL:https://www.allelitewrestling.com/events/40
+CATEGORIES:AEW
+END:VEVENT
+BEGIN:VEVENT
+UID:aew-41@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:AEW Dynamite: Hidalgo
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+TRANSP:TRANSPARENT
+DESCRIPTION:Weekly TV\nStart time not announced yet.\nhttps://www.allelitew
+ restling.com/events/41
+URL:https://www.allelitewrestling.com/events/41
+CATEGORIES:AEW
+END:VEVENT
+END:VCALENDAR

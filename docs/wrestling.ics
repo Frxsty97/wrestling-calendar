@@ -1,0 +1,589 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Frxsty97//wrestling-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wrestling: WWE + AEW
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:wwe-survivor-series-war-games@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Survivor Series: WarGames
+DTSTART:20261128T223000Z
+DTEND:20261129T023000Z
+LOCATION:Daikin Park\, Houston\, TX
+DESCRIPTION:Premium live event / PPV\nWWE's listed time (often when doors o
+ pen\, so the show may start a bit later).\nhttps://www.wwe.com/event/survi
+ vor-series-war-games
+URL:https://www.wwe.com/event/survivor-series-war-games
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-monday-night-raw-89@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Monday Night RAW
+DTSTART:20261201T010000Z
+DTEND:20261201T040000Z
+LOCATION:Simmons Bank Arena\, North Little Rock\, AR
+DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
+ monday-night-raw-89
+URL:https://www.wwe.com/event/monday-night-raw-89
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:gen-wwe-nxt-20261201@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE NXT
+DTSTART:20261202T010000Z
+DTEND:20261202T030000Z
+DESCRIPTION:Weekly TV\nUsual weekly slot (generated\, not from an official 
+ listing) - check for schedule changes.\nhttps://www.wwe.com/shows/wwenxt
+URL:https://www.wwe.com/shows/wwenxt
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:aew-31@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:AEW Dynamite: Laredo
+DTSTART:20261203T003000Z
+DTEND:20261203T033000Z
+DESCRIPTION:Weekly TV\nAEW's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.allelitewrestling.com/events/31
+URL:https://www.allelitewrestling.com/events/31
+CATEGORIES:AEW
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-friday-night-smackdown-92@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Friday Night SmackDown
+DTSTART:20261205T010000Z
+DTEND:20261205T030000Z
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
+ friday-night-smackdown-92
+URL:https://www.wwe.com/event/friday-night-smackdown-92
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:aew-30@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:AEW Collision: San Antonio
+DTSTART:20261206T000000Z
+DTEND:20261206T030000Z
+DESCRIPTION:Weekly TV\nAEW's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.allelitewrestling.com/events/30
+URL:https://www.allelitewrestling.com/events/30
+CATEGORIES:AEW
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-monday-night-raw-90@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Monday Night RAW
+DTSTART:20261208T010000Z
+DTEND:20261208T040000Z
+LOCATION:Huntington Center\, Toledo\, OH
+DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
+ monday-night-raw-90
+URL:https://www.wwe.com/event/monday-night-raw-90
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:gen-wwe-nxt-20261208@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE NXT
+DTSTART:20261209T010000Z
+DTEND:20261209T030000Z
+DESCRIPTION:Weekly TV\nUsual weekly slot (generated\, not from an official 
+ listing) - check for schedule changes.\nhttps://www.wwe.com/shows/wwenxt
+URL:https://www.wwe.com/shows/wwenxt
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:aew-28@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:AEW Dynamite/Collision: Winter Is Coming
+DTSTART:20261210T003000Z
+DTEND:20261210T033000Z
+DESCRIPTION:Weekly TV\nAEW's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.allelitewrestling.com/events/28
+URL:https://www.allelitewrestling.com/events/28
+CATEGORIES:AEW
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-friday-night-smackdown-89@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Friday Night SmackDown
+DTSTART:20261211T103000Z
+DTEND:20261211T133000Z
+LOCATION:RAC Arena\, Perth\, WA
+DESCRIPTION:Weekly TV\nWWE's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.wwe.com/event/friday-night-smackdo
+ wn-89
+URL:https://www.wwe.com/event/friday-night-smackdown-89
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-wrestlepalooza-perth@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Wrestlepalooza: Perth
+DTSTART:20261212T113000Z
+DTEND:20261212T153000Z
+LOCATION:RAC Arena\, Perth\, WA
+DESCRIPTION:Premium live event / PPV\nWWE's listed time (often when doors o
+ pen\, so the show may start a bit later).\nhttps://www.wwe.com/event/wrest
+ lepalooza-perth
+URL:https://www.wwe.com/event/wrestlepalooza-perth
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-monday-night-raw-87@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Monday Night RAW
+DTSTART:20261214T103000Z
+DTEND:20261214T133000Z
+LOCATION:RAC Arena\, Perth\, WA
+DESCRIPTION:Weekly TV\nWWE's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.wwe.com/event/monday-night-raw-87
+URL:https://www.wwe.com/event/monday-night-raw-87
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-john-cena-classic@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE John Cena Classic
+DTSTART:20261215T003000Z
+DTEND:20261215T033000Z
+LOCATION:ESPN Wide World of Sports\, Orlando\, FL
+DESCRIPTION:Special event\nWWE's listed time (often when doors open\, so th
+ e show may start a bit later).\nhttps://www.wwe.com/event/john-cena-classi
+ c
+URL:https://www.wwe.com/event/john-cena-classic
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-worlds-collide-doomsday@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Worlds Collide: Doomsday
+DTSTART:20261216T003000Z
+DTEND:20261216T033000Z
+LOCATION:ESPN Wide World of Sports\, Orlando\, FL
+DESCRIPTION:Special event\nWWE's listed time (often when doors open\, so th
+ e show may start a bit later).\nhttps://www.wwe.com/event/worlds-collide-d
+ oomsday
+URL:https://www.wwe.com/event/worlds-collide-doomsday
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:gen-wwe-nxt-20261215@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE NXT
+DTSTART:20261216T010000Z
+DTEND:20261216T030000Z
+DESCRIPTION:Weekly TV\nUsual weekly slot (generated\, not from an official 
+ listing) - check for schedule changes.\nhttps://www.wwe.com/shows/wwenxt
+URL:https://www.wwe.com/shows/wwenxt
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:aew-38@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:AEW Dynamite/Collision: Oklahoma City
+DTSTART:20261217T003000Z
+DTEND:20261217T033000Z
+DESCRIPTION:Weekly TV\nAEW's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.allelitewrestling.com/events/38
+URL:https://www.allelitewrestling.com/events/38
+CATEGORIES:AEW
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-friday-night-smackdown-93@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Friday Night SmackDown
+DTSTART:20261219T010000Z
+DTEND:20261219T030000Z
+LOCATION:PeoplesBank Arena\, Hartford\, CT
+DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
+ friday-night-smackdown-93
+URL:https://www.wwe.com/event/friday-night-smackdown-93
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:aew-27@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:AEW: Worlds End
+DTSTART:20261220T000000Z
+DTEND:20261220T040000Z
+DESCRIPTION:Premium live event / PPV\nAEW's listed time (often when doors o
+ pen\, so the show may start a bit later).\nhttps://www.allelitewrestling.c
+ om/events/27
+URL:https://www.allelitewrestling.com/events/27
+CATEGORIES:AEW
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-two-shows-one-night-raw-smackdown-1@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Two Shows\, One Night: RAW & SmackDown
+DTSTART:20261221T233000Z
+DTEND:20261222T023000Z
+LOCATION:Capital One Arena\, Washington\, DC
+DESCRIPTION:Weekly TV\nWWE's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.wwe.com/event/two-shows-one-night-
+ raw-smackdown-1
+URL:https://www.wwe.com/event/two-shows-one-night-raw-smackdown-1
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:gen-wwe-nxt-20261222@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE NXT
+DTSTART:20261223T010000Z
+DTEND:20261223T030000Z
+DESCRIPTION:Weekly TV\nUsual weekly slot (generated\, not from an official 
+ listing) - check for schedule changes.\nhttps://www.wwe.com/shows/wwenxt
+URL:https://www.wwe.com/shows/wwenxt
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:aew-26@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:AEW Dynamite/Collision: Holiday Bash
+DTSTART:20261224T013000Z
+DTEND:20261224T043000Z
+DESCRIPTION:Weekly TV\nAEW's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.allelitewrestling.com/events/26
+URL:https://www.allelitewrestling.com/events/26
+CATEGORIES:AEW
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-two-shows-one-night-raw-smackdown-0@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Two Shows\, One Night: RAW & SmackDown
+DTSTART:20261228T233000Z
+DTEND:20261229T023000Z
+LOCATION:Benchmark International Arena\, Tampa\, FL
+DESCRIPTION:Weekly TV\nWWE's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.wwe.com/event/two-shows-one-night-
+ raw-smackdown-0
+URL:https://www.wwe.com/event/two-shows-one-night-raw-smackdown-0
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:gen-wwe-nxt-20261229@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE NXT
+DTSTART:20261230T010000Z
+DTEND:20261230T030000Z
+DESCRIPTION:Weekly TV\nUsual weekly slot (generated\, not from an official 
+ listing) - check for schedule changes.\nhttps://www.wwe.com/shows/wwenxt
+URL:https://www.wwe.com/shows/wwenxt
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:aew-36@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:AEW Dynamite: New Year's Smash
+DTSTART:20270101T203000Z
+DTEND:20270101T233000Z
+DESCRIPTION:Weekly TV\nAEW's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.allelitewrestling.com/events/36
+URL:https://www.allelitewrestling.com/events/36
+CATEGORIES:AEW
+END:VEVENT
+BEGIN:VEVENT
+UID:aew-37@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:AEW Collision: New Year's Smash
+DTSTART:20270103T003000Z
+DTEND:20270103T033000Z
+DESCRIPTION:Weekly TV\nAEW's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.allelitewrestling.com/events/37
+URL:https://www.allelitewrestling.com/events/37
+CATEGORIES:AEW
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-monday-night-raw-91@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Monday Night RAW
+DTSTART:20270105T010000Z
+DTEND:20270105T040000Z
+LOCATION:Frost Bank Center\, San Antonio\, TX
+DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
+ monday-night-raw-91
+URL:https://www.wwe.com/event/monday-night-raw-91
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:gen-wwe-nxt-20270105@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE NXT
+DTSTART:20270106T010000Z
+DTEND:20270106T030000Z
+DESCRIPTION:Weekly TV\nUsual weekly slot (generated\, not from an official 
+ listing) - check for schedule changes.\nhttps://www.wwe.com/shows/wwenxt
+URL:https://www.wwe.com/shows/wwenxt
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:aew-39@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:AEW Dynamite: Cedar Park
+DTSTART:20270107T003000Z
+DTEND:20270107T033000Z
+DESCRIPTION:Weekly TV\nAEW's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.allelitewrestling.com/events/39
+URL:https://www.allelitewrestling.com/events/39
+CATEGORIES:AEW
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-friday-night-smackdown-95@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Friday Night SmackDown
+DTSTART:20270109T010000Z
+DTEND:20270109T030000Z
+LOCATION:FedExForum\, Memphis\, TN
+DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
+ friday-night-smackdown-95
+URL:https://www.wwe.com/event/friday-night-smackdown-95
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:aew-40@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:AEW Collision: Arlington
+DTSTART:20270110T003000Z
+DTEND:20270110T033000Z
+DESCRIPTION:Weekly TV\nAEW's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.allelitewrestling.com/events/40
+URL:https://www.allelitewrestling.com/events/40
+CATEGORIES:AEW
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-monday-night-raw-92@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Monday Night RAW
+DTSTART:20270112T010000Z
+DTEND:20270112T040000Z
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
+ monday-night-raw-92
+URL:https://www.wwe.com/event/monday-night-raw-92
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:gen-wwe-nxt-20270112@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE NXT
+DTSTART:20270113T010000Z
+DTEND:20270113T030000Z
+DESCRIPTION:Weekly TV\nUsual weekly slot (generated\, not from an official 
+ listing) - check for schedule changes.\nhttps://www.wwe.com/shows/wwenxt
+URL:https://www.wwe.com/shows/wwenxt
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:aew-41@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:AEW Dynamite: Hidalgo
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+TRANSP:TRANSPARENT
+DESCRIPTION:Weekly TV\nStart time not announced yet.\nhttps://www.allelitew
+ restling.com/events/41
+URL:https://www.allelitewrestling.com/events/41
+CATEGORIES:AEW
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-friday-night-smackdown-87@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Friday Night SmackDown
+DTSTART:20270115T183000Z
+DTEND:20270115T213000Z
+LOCATION:Forest National\, Brussels\, Belgium
+DESCRIPTION:Weekly TV\nWWE's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.wwe.com/event/friday-night-smackdo
+ wn-87
+URL:https://www.wwe.com/event/friday-night-smackdown-87
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-monday-night-raw-86@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Monday Night RAW
+DTSTART:20270118T193000Z
+DTEND:20270118T223000Z
+LOCATION:OVO Hydro\, Glasgow\, Scotland
+DESCRIPTION:Weekly TV\nWWE's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.wwe.com/event/monday-night-raw-86
+URL:https://www.wwe.com/event/monday-night-raw-86
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:gen-wwe-nxt-20270119@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE NXT
+DTSTART:20270120T010000Z
+DTEND:20270120T030000Z
+DESCRIPTION:Weekly TV\nUsual weekly slot (generated\, not from an official 
+ listing) - check for schedule changes.\nhttps://www.wwe.com/shows/wwenxt
+URL:https://www.wwe.com/shows/wwenxt
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-friday-night-smackdown-88@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Friday Night SmackDown
+DTSTART:20270122T193000Z
+DTEND:20270122T223000Z
+LOCATION:Co-Op Live\, Manchester\, England
+DESCRIPTION:Weekly TV\nWWE's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.wwe.com/event/friday-night-smackdo
+ wn-88
+URL:https://www.wwe.com/event/friday-night-smackdown-88
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-monday-night-raw-85@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Monday Night RAW
+DTSTART:20270125T193000Z
+DTEND:20270125T223000Z
+LOCATION:3Arena\, Dublin\, Ireland
+DESCRIPTION:Weekly TV\nWWE's listed time (often when doors open\, so the sh
+ ow may start a bit later).\nhttps://www.wwe.com/event/monday-night-raw-85
+URL:https://www.wwe.com/event/monday-night-raw-85
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:gen-wwe-nxt-20270126@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE NXT
+DTSTART:20270127T010000Z
+DTEND:20270127T030000Z
+DESCRIPTION:Weekly TV\nUsual weekly slot (generated\, not from an official 
+ listing) - check for schedule changes.\nhttps://www.wwe.com/shows/wwenxt
+URL:https://www.wwe.com/shows/wwenxt
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-friday-night-smackdown-96@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Friday Night SmackDown
+DTSTART:20270130T010000Z
+DTEND:20270130T030000Z
+LOCATION:Moda Center\, Portland\, OR
+DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
+ friday-night-smackdown-96
+URL:https://www.wwe.com/event/friday-night-smackdown-96
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-monday-night-raw-93@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Monday Night RAW
+DTSTART:20270202T010000Z
+DTEND:20270202T040000Z
+LOCATION:Climate Pledge Arena\, Seattle\, WA
+DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
+ monday-night-raw-93
+URL:https://www.wwe.com/event/monday-night-raw-93
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:gen-wwe-nxt-20270202@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE NXT
+DTSTART:20270203T010000Z
+DTEND:20270203T030000Z
+DESCRIPTION:Weekly TV\nUsual weekly slot (generated\, not from an official 
+ listing) - check for schedule changes.\nhttps://www.wwe.com/shows/wwenxt
+URL:https://www.wwe.com/shows/wwenxt
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-smackdown-x-aaa-road-to-rey-de-reyes@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE SmackDown x AAA Road to Rey de Reyes
+DTSTART:20270206T010000Z
+DTEND:20270206T030000Z
+LOCATION:Desert Diamond Arena\, Glendale\, AZ
+DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
+ smackdown-x-aaa-road-to-rey-de-reyes
+URL:https://www.wwe.com/event/smackdown-x-aaa-road-to-rey-de-reyes
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-royal-rumble-2@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Royal Rumble
+DTSTART:20270206T223000Z
+DTEND:20270207T023000Z
+LOCATION:State Farm Stadium\, Glendale\, AZ
+DESCRIPTION:Premium live event / PPV\nWWE's listed time (often when doors o
+ pen\, so the show may start a bit later).\nhttps://www.wwe.com/event/royal
+ -rumble-2
+URL:https://www.wwe.com/event/royal-rumble-2
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-monday-night-raw-94@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Monday Night RAW
+DTSTART:20270209T010000Z
+DTEND:20270209T040000Z
+LOCATION:Honda Center\, Anaheim\, CA
+DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
+ monday-night-raw-94
+URL:https://www.wwe.com/event/monday-night-raw-94
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-friday-night-smackdown-97@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Friday Night SmackDown
+DTSTART:20270213T010000Z
+DTEND:20270213T030000Z
+LOCATION:American Airlines Center\, Dallas\, TX
+DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
+ friday-night-smackdown-97
+URL:https://www.wwe.com/event/friday-night-smackdown-97
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-monday-night-raw-95@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Monday Night RAW
+DTSTART:20270216T010000Z
+DTEND:20270216T040000Z
+LOCATION:State Farm Arena\, Atlanta\, GA
+DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
+ monday-night-raw-95
+URL:https://www.wwe.com/event/monday-night-raw-95
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-monday-night-raw-75@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Friday Night SmackDown
+DTSTART:20270220T010000Z
+DTEND:20270220T030000Z
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
+ monday-night-raw-75
+URL:https://www.wwe.com/event/monday-night-raw-75
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-monday-night-raw-96@wrestling-calendar
+DTSTAMP:20261127T000000Z
+SUMMARY:WWE Monday Night RAW
+DTSTART:20270223T010000Z
+DTEND:20270223T040000Z
+LOCATION:Gainbridge Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
+ monday-night-raw-96
+URL:https://www.wwe.com/event/monday-night-raw-96
+CATEGORIES:WWE
+END:VEVENT
+END:VCALENDAR

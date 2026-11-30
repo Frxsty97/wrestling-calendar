@@ -134,9 +134,9 @@
   "promotion": "AEW",
   "name": "AEW Dynamite: Hidalgo",
   "kind": "tv",
-  "start": "2027-01-13T18:38:29+00:00",
-  "time_known": false,
-  "tz": "America/New_York",
+  "start": "2027-01-14T00:30:00+00:00",
+  "time_known": true,
+  "tz": "America/Chicago",
   "venue": "Payne Arena",
   "location": "Hidalgo, TX",
   "url": "https://www.allelitewrestling.com/events/41",
@@ -291,6 +291,19 @@
   "generated": true,
   "hours": 2,
   "first_seen": "2026-11-27"
+ },
+ "wwe-elimination-chamber-newark": {
+  "uid": "wwe-elimination-chamber-newark",
+  "promotion": "WWE",
+  "name": "Elimination Chamber: Newark",
+  "kind": "ple",
+  "start": "2027-02-27T22:30:00+00:00",
+  "time_known": true,
+  "tz": "America/New_York",
+  "venue": "Prudential Center",
+  "location": "Newark, NJ",
+  "url": "https://www.wwe.com/event/elimination-chamber-newark",
+  "first_seen": "2026-11-30"
  },
  "wwe-friday-night-smackdown-87": {
   "uid": "wwe-friday-night-smackdown-87",
@@ -655,5 +668,18 @@
   "location": "Perth, WA",
   "url": "https://www.wwe.com/event/wrestlepalooza-perth",
   "first_seen": "2026-11-27"
+ },
+ "wwe-wwe-in-mexico-city": {
+  "uid": "wwe-wwe-in-mexico-city",
+  "promotion": "WWE",
+  "name": "WWE in Mexico City",
+  "kind": "special",
+  "start": "2027-06-12T22:30:00+00:00",
+  "time_known": true,
+  "tz": "America/Mexico_City",
+  "venue": "Banorte Stadium (Formerly Azteca)",
+  "location": "Mexico City, CMX",
+  "url": "https://www.wwe.com/event/wwe-in-mexico-city",
+  "first_seen": "2026-11-30"
  }
 }

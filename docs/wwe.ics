@@ -463,4 +463,30 @@ DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
 URL:https://www.wwe.com/event/monday-night-raw-96
 CATEGORIES:WWE
 END:VEVENT
+BEGIN:VEVENT
+UID:wwe-elimination-chamber-newark@wrestling-calendar
+DTSTAMP:20261130T000000Z
+SUMMARY:WWE Elimination Chamber: Newark
+DTSTART:20270227T223000Z
+DTEND:20270228T023000Z
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:Premium live event / PPV\nWWE's listed time (often when doors o
+ pen\, so the show may start a bit later).\nhttps://www.wwe.com/event/elimi
+ nation-chamber-newark
+URL:https://www.wwe.com/event/elimination-chamber-newark
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-wwe-in-mexico-city@wrestling-calendar
+DTSTAMP:20261130T000000Z
+SUMMARY:WWE in Mexico City
+DTSTART:20270612T223000Z
+DTEND:20270613T013000Z
+LOCATION:Banorte Stadium (Formerly Azteca)\, Mexico City\, CMX
+DESCRIPTION:Special event\nWWE's listed time (often when doors open\, so th
+ e show may start a bit later).\nhttps://www.wwe.com/event/wwe-in-mexico-ci
+ ty
+URL:https://www.wwe.com/event/wwe-in-mexico-city
+CATEGORIES:WWE
+END:VEVENT
 END:VCALENDAR

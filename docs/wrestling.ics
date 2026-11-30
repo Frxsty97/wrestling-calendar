@@ -396,12 +396,11 @@ BEGIN:VEVENT
 UID:aew-41@wrestling-calendar
 DTSTAMP:20261127T000000Z
 SUMMARY:AEW Dynamite: Hidalgo
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-TRANSP:TRANSPARENT
+DTSTART:20270114T010000Z
+DTEND:20270114T030000Z
 LOCATION:Payne Arena\, Hidalgo\, TX
-DESCRIPTION:Weekly TV\nStart time not announced yet.\nhttps://www.allelitew
- restling.com/events/41
+DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.allelitewrestl
+ ing.com/events/41
 URL:https://www.allelitewrestling.com/events/41
 CATEGORIES:AEW
 END:VEVENT
@@ -595,6 +594,32 @@ LOCATION:Gainbridge Fieldhouse\, Indianapolis\, IN
 DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
  monday-night-raw-96
 URL:https://www.wwe.com/event/monday-night-raw-96
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-elimination-chamber-newark@wrestling-calendar
+DTSTAMP:20261130T000000Z
+SUMMARY:WWE Elimination Chamber: Newark
+DTSTART:20270227T223000Z
+DTEND:20270228T023000Z
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:Premium live event / PPV\nWWE's listed time (often when doors o
+ pen\, so the show may start a bit later).\nhttps://www.wwe.com/event/elimi
+ nation-chamber-newark
+URL:https://www.wwe.com/event/elimination-chamber-newark
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-wwe-in-mexico-city@wrestling-calendar
+DTSTAMP:20261130T000000Z
+SUMMARY:WWE in Mexico City
+DTSTART:20270612T223000Z
+DTEND:20270613T013000Z
+LOCATION:Banorte Stadium (Formerly Azteca)\, Mexico City\, CMX
+DESCRIPTION:Special event\nWWE's listed time (often when doors open\, so th
+ e show may start a bit later).\nhttps://www.wwe.com/event/wwe-in-mexico-ci
+ ty
+URL:https://www.wwe.com/event/wwe-in-mexico-city
 CATEGORIES:WWE
 END:VEVENT
 END:VCALENDAR

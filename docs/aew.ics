@@ -132,12 +132,11 @@ BEGIN:VEVENT
 UID:aew-41@wrestling-calendar
 DTSTAMP:20261127T000000Z
 SUMMARY:AEW Dynamite: Hidalgo
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-TRANSP:TRANSPARENT
+DTSTART:20270114T010000Z
+DTEND:20270114T030000Z
 LOCATION:Payne Arena\, Hidalgo\, TX
-DESCRIPTION:Weekly TV\nStart time not announced yet.\nhttps://www.allelitew
- restling.com/events/41
+DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.allelitewrestl
+ ing.com/events/41
 URL:https://www.allelitewrestling.com/events/41
 CATEGORIES:AEW
 END:VEVENT

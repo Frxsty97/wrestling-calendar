@@ -46,7 +46,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aew-31@wrestling-calendar
 DTSTAMP:20261127T000000Z
-SUMMARY:AEW Dynamite: Laredo
+SUMMARY:AEW Dynamite/Collision: Laredo
 DTSTART:20261203T010000Z
 DTEND:20261203T030000Z
 LOCATION:Sames Auto Arena\, Laredo\, TX
@@ -391,18 +391,6 @@ DESCRIPTION:Weekly TV\nUsual weekly slot (generated\, not from an official
  listing) - check for schedule changes.\nhttps://www.wwe.com/shows/wwenxt
 URL:https://www.wwe.com/shows/wwenxt
 CATEGORIES:WWE
-END:VEVENT
-BEGIN:VEVENT
-UID:aew-41@wrestling-calendar
-DTSTAMP:20261127T000000Z
-SUMMARY:AEW Dynamite: Hidalgo
-DTSTART:20270114T010000Z
-DTEND:20270114T030000Z
-LOCATION:Payne Arena\, Hidalgo\, TX
-DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.allelitewrestl
- ing.com/events/41
-URL:https://www.allelitewrestling.com/events/41
-CATEGORIES:AEW
 END:VEVENT
 BEGIN:VEVENT
 UID:wwe-friday-night-smackdown-87@wrestling-calendar

@@ -54,7 +54,7 @@
  "aew-31": {
   "uid": "aew-31",
   "promotion": "AEW",
-  "name": "AEW Dynamite: Laredo",
+  "name": "AEW Dynamite/Collision: Laredo",
   "kind": "tv",
   "start": "2026-12-03T00:30:00+00:00",
   "time_known": true,
@@ -127,19 +127,6 @@
   "venue": "Arlington Expo Center",
   "location": "Arlington, TX",
   "url": "https://www.allelitewrestling.com/events/40",
-  "first_seen": "2026-11-27"
- },
- "aew-41": {
-  "uid": "aew-41",
-  "promotion": "AEW",
-  "name": "AEW Dynamite: Hidalgo",
-  "kind": "tv",
-  "start": "2027-01-14T00:30:00+00:00",
-  "time_known": true,
-  "tz": "America/Chicago",
-  "venue": "Payne Arena",
-  "location": "Hidalgo, TX",
-  "url": "https://www.allelitewrestling.com/events/41",
   "first_seen": "2026-11-27"
  },
  "gen-wwe-nxt-20261201": {

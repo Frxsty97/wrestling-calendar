@@ -416,6 +416,17 @@ URL:https://www.wwe.com/event/monday-night-raw-94
 CATEGORIES:WWE
 END:VEVENT
 BEGIN:VEVENT
+UID:gen-wwe-nxt-20270209@wrestling-calendar
+DTSTAMP:20261203T000000Z
+SUMMARY:WWE NXT
+DTSTART:20270210T010000Z
+DTEND:20270210T030000Z
+DESCRIPTION:Weekly TV\nUsual weekly slot (generated\, not from an official 
+ listing) - check for schedule changes.\nhttps://www.wwe.com/shows/wwenxt
+URL:https://www.wwe.com/shows/wwenxt
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
 UID:wwe-friday-night-smackdown-97@wrestling-calendar
 DTSTAMP:20261127T000000Z
 SUMMARY:WWE Friday Night SmackDown
@@ -474,6 +485,18 @@ DESCRIPTION:Premium live event / PPV\nWWE's listed time (often when doors o
  pen\, so the show may start a bit later).\nhttps://www.wwe.com/event/elimi
  nation-chamber-newark
 URL:https://www.wwe.com/event/elimination-chamber-newark
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-friday-night-smackdown-98@wrestling-calendar
+DTSTAMP:20261203T000000Z
+SUMMARY:WWE Friday Night SmackDown
+DTSTART:20270320T000000Z
+DTEND:20270320T020000Z
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
+ friday-night-smackdown-98
+URL:https://www.wwe.com/event/friday-night-smackdown-98
 CATEGORIES:WWE
 END:VEVENT
 BEGIN:VEVENT

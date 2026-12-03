@@ -59,8 +59,8 @@
   "start": "2026-12-03T00:30:00+00:00",
   "time_known": true,
   "tz": "America/Chicago",
-  "venue": "Sames Auto Arena",
-  "location": "Laredo, TX",
+  "venue": "",
+  "location": "",
   "url": "https://www.allelitewrestling.com/events/31",
   "first_seen": "2026-11-27"
  },
@@ -279,6 +279,21 @@
   "hours": 2,
   "first_seen": "2026-11-27"
  },
+ "gen-wwe-nxt-20270209": {
+  "uid": "gen-wwe-nxt-20270209",
+  "promotion": "WWE",
+  "name": "WWE NXT",
+  "kind": "tv",
+  "start": "2027-02-10T01:00:00+00:00",
+  "time_known": true,
+  "tz": "America/New_York",
+  "venue": "",
+  "location": "",
+  "url": "https://www.wwe.com/shows/wwenxt",
+  "generated": true,
+  "hours": 2,
+  "first_seen": "2026-12-03"
+ },
  "wwe-elimination-chamber-newark": {
   "uid": "wwe-elimination-chamber-newark",
   "promotion": "WWE",
@@ -395,6 +410,19 @@
   "location": "Dallas, TX",
   "url": "https://www.wwe.com/event/friday-night-smackdown-97",
   "first_seen": "2026-11-27"
+ },
+ "wwe-friday-night-smackdown-98": {
+  "uid": "wwe-friday-night-smackdown-98",
+  "promotion": "WWE",
+  "name": "Friday Night SmackDown",
+  "kind": "tv",
+  "start": "2027-03-19T23:30:00+00:00",
+  "time_known": true,
+  "tz": "America/New_York",
+  "venue": "Rocket Arena",
+  "location": "Cleveland, OH",
+  "url": "https://www.wwe.com/event/friday-night-smackdown-98",
+  "first_seen": "2026-12-03"
  },
  "wwe-john-cena-classic": {
   "uid": "wwe-john-cena-classic",

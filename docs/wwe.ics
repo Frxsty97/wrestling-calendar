@@ -107,12 +107,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wwe-monday-night-raw-87@wrestling-calendar
 DTSTAMP:20261127T000000Z
-SUMMARY:WWE Monday Night RAW
+SUMMARY:WWE Rey Mysterio's Last Time in Perth
 DTSTART:20261214T103000Z
 DTEND:20261214T133000Z
 LOCATION:RAC Arena\, Perth\, WA
-DESCRIPTION:Weekly TV\nWWE's listed time (often when doors open\, so the sh
- ow may start a bit later).\nhttps://www.wwe.com/event/monday-night-raw-87
+DESCRIPTION:Special event\nWWE's listed time (often when doors open\, so th
+ e show may start a bit later).\nhttps://www.wwe.com/event/monday-night-raw
+ -87
 URL:https://www.wwe.com/event/monday-night-raw-87
 CATEGORIES:WWE
 END:VEVENT
@@ -216,12 +217,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wwe-monday-night-raw-91@wrestling-calendar
 DTSTAMP:20261127T000000Z
-SUMMARY:WWE Monday Night RAW
-DTSTART:20270105T010000Z
-DTEND:20270105T040000Z
+SUMMARY:WWE Rey Mysterio's Last Time in San Antonio
+DTSTART:20270105T003000Z
+DTEND:20270105T033000Z
 LOCATION:Frost Bank Center\, San Antonio\, TX
-DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
- monday-night-raw-91
+DESCRIPTION:Special event\nWWE's listed time (often when doors open\, so th
+ e show may start a bit later).\nhttps://www.wwe.com/event/monday-night-raw
+ -91
 URL:https://www.wwe.com/event/monday-night-raw-91
 CATEGORIES:WWE
 END:VEVENT

@@ -479,8 +479,8 @@
  "wwe-monday-night-raw-87": {
   "uid": "wwe-monday-night-raw-87",
   "promotion": "WWE",
-  "name": "Monday Night RAW",
-  "kind": "tv",
+  "name": "Rey Mysterio's Last Time in Perth",
+  "kind": "special",
   "start": "2026-12-14T10:30:00+00:00",
   "time_known": true,
   "tz": "Australia/Perth",
@@ -518,8 +518,8 @@
  "wwe-monday-night-raw-91": {
   "uid": "wwe-monday-night-raw-91",
   "promotion": "WWE",
-  "name": "Monday Night RAW",
-  "kind": "tv",
+  "name": "Rey Mysterio's Last Time in San Antonio",
+  "kind": "special",
   "start": "2027-01-05T00:30:00+00:00",
   "time_known": true,
   "tz": "America/Chicago",

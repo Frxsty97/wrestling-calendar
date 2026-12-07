@@ -264,13 +264,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wwe-two-shows-one-night-raw-smackdown-0@wrestling-calendar
 DTSTAMP:20261127T000000Z
-SUMMARY:WWE Two Shows\, One Night: RAW & SmackDown
+SUMMARY:WWE Two Shows One Night RAW SmackDown
 DTSTART:20261228T233000Z
 DTEND:20261229T023000Z
 LOCATION:Benchmark International Arena\, Tampa\, FL
-DESCRIPTION:Weekly TV\nWWE's listed time (often when doors open\, so the sh
- ow may start a bit later).\nhttps://www.wwe.com/event/two-shows-one-night-
- raw-smackdown-0
+DESCRIPTION:Special event\nWWE's listed time (often when doors open\, so th
+ e show may start a bit later).\nhttps://www.wwe.com/event/two-shows-one-ni
+ ght-raw-smackdown-0
 URL:https://www.wwe.com/event/two-shows-one-night-raw-smackdown-0
 CATEGORIES:WWE
 END:VEVENT

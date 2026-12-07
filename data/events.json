@@ -635,8 +635,8 @@
  "wwe-two-shows-one-night-raw-smackdown-0": {
   "uid": "wwe-two-shows-one-night-raw-smackdown-0",
   "promotion": "WWE",
-  "name": "Two Shows, One Night: RAW & SmackDown",
-  "kind": "tv",
+  "name": "Two Shows One Night RAW SmackDown",
+  "kind": "special",
   "start": "2026-12-28T23:30:00+00:00",
   "time_known": true,
   "tz": "America/New_York",

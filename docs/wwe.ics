@@ -490,6 +490,42 @@ URL:https://www.wwe.com/event/elimination-chamber-newark
 CATEGORIES:WWE
 END:VEVENT
 BEGIN:VEVENT
+UID:wwe-monday-night-raw-97@wrestling-calendar
+DTSTAMP:20261208T000000Z
+SUMMARY:WWE Monday Night RAW
+DTSTART:20270302T010000Z
+DTEND:20270302T040000Z
+LOCATION:CFG Bank Arena\, Baltimore\, MD
+DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
+ monday-night-raw-97
+URL:https://www.wwe.com/event/monday-night-raw-97
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-monday-night-raw-98@wrestling-calendar
+DTSTAMP:20261208T000000Z
+SUMMARY:WWE Monday Night RAW
+DTSTART:20270309T010000Z
+DTEND:20270309T040000Z
+LOCATION:Colonial Life Arena\, Columbia\, SC
+DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
+ monday-night-raw-98
+URL:https://www.wwe.com/event/monday-night-raw-98
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-monday-night-raw-99@wrestling-calendar
+DTSTAMP:20261208T000000Z
+SUMMARY:WWE Monday Night RAW
+DTSTART:20270316T000000Z
+DTEND:20270316T030000Z
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
+ monday-night-raw-99
+URL:https://www.wwe.com/event/monday-night-raw-99
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
 UID:wwe-friday-night-smackdown-98@wrestling-calendar
 DTSTAMP:20261203T000000Z
 SUMMARY:WWE Friday Night SmackDown
@@ -499,6 +535,30 @@ LOCATION:Rocket Arena\, Cleveland\, OH
 DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
  friday-night-smackdown-98
 URL:https://www.wwe.com/event/friday-night-smackdown-98
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-monday-night-raw-100@wrestling-calendar
+DTSTAMP:20261208T000000Z
+SUMMARY:WWE Monday Night RAW
+DTSTART:20270323T000000Z
+DTEND:20270323T030000Z
+LOCATION:KeyBank Center\, Buffalo\, NY
+DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
+ monday-night-raw-100
+URL:https://www.wwe.com/event/monday-night-raw-100
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-monday-night-raw-101@wrestling-calendar
+DTSTAMP:20261208T000000Z
+SUMMARY:WWE Monday Night RAW
+DTSTART:20270330T000000Z
+DTEND:20270330T030000Z
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
+ monday-night-raw-101
+URL:https://www.wwe.com/event/monday-night-raw-101
 CATEGORIES:WWE
 END:VEVENT
 BEGIN:VEVENT

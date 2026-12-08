@@ -437,6 +437,32 @@
   "url": "https://www.wwe.com/event/john-cena-classic",
   "first_seen": "2026-11-27"
  },
+ "wwe-monday-night-raw-100": {
+  "uid": "wwe-monday-night-raw-100",
+  "promotion": "WWE",
+  "name": "Monday Night RAW",
+  "kind": "tv",
+  "start": "2027-03-22T23:30:00+00:00",
+  "time_known": true,
+  "tz": "America/New_York",
+  "venue": "KeyBank Center",
+  "location": "Buffalo, NY",
+  "url": "https://www.wwe.com/event/monday-night-raw-100",
+  "first_seen": "2026-12-08"
+ },
+ "wwe-monday-night-raw-101": {
+  "uid": "wwe-monday-night-raw-101",
+  "promotion": "WWE",
+  "name": "Monday Night RAW",
+  "kind": "tv",
+  "start": "2027-03-29T23:30:00+00:00",
+  "time_known": true,
+  "tz": "America/New_York",
+  "venue": "TD Garden",
+  "location": "Boston, MA",
+  "url": "https://www.wwe.com/event/monday-night-raw-101",
+  "first_seen": "2026-12-08"
+ },
  "wwe-monday-night-raw-75": {
   "uid": "wwe-monday-night-raw-75",
   "promotion": "WWE",
@@ -592,6 +618,45 @@
   "location": "Indianapolis, IN",
   "url": "https://www.wwe.com/event/monday-night-raw-96",
   "first_seen": "2026-11-27"
+ },
+ "wwe-monday-night-raw-97": {
+  "uid": "wwe-monday-night-raw-97",
+  "promotion": "WWE",
+  "name": "Monday Night RAW",
+  "kind": "tv",
+  "start": "2027-03-02T00:30:00+00:00",
+  "time_known": true,
+  "tz": "America/New_York",
+  "venue": "CFG Bank Arena",
+  "location": "Baltimore, MD",
+  "url": "https://www.wwe.com/event/monday-night-raw-97",
+  "first_seen": "2026-12-08"
+ },
+ "wwe-monday-night-raw-98": {
+  "uid": "wwe-monday-night-raw-98",
+  "promotion": "WWE",
+  "name": "Monday Night RAW",
+  "kind": "tv",
+  "start": "2027-03-09T00:30:00+00:00",
+  "time_known": true,
+  "tz": "America/New_York",
+  "venue": "Colonial Life Arena",
+  "location": "Columbia, SC",
+  "url": "https://www.wwe.com/event/monday-night-raw-98",
+  "first_seen": "2026-12-08"
+ },
+ "wwe-monday-night-raw-99": {
+  "uid": "wwe-monday-night-raw-99",
+  "promotion": "WWE",
+  "name": "Monday Night RAW",
+  "kind": "tv",
+  "start": "2027-03-15T23:30:00+00:00",
+  "time_known": true,
+  "tz": "America/Toronto",
+  "venue": "Bell Centre",
+  "location": "Montreal, QC",
+  "url": "https://www.wwe.com/event/monday-night-raw-99",
+  "first_seen": "2026-12-08"
  },
  "wwe-royal-rumble-2": {
   "uid": "wwe-royal-rumble-2",

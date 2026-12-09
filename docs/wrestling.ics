@@ -572,6 +572,17 @@ URL:https://www.wwe.com/event/monday-night-raw-95
 CATEGORIES:WWE
 END:VEVENT
 BEGIN:VEVENT
+UID:gen-wwe-nxt-20270216@wrestling-calendar
+DTSTAMP:20261209T000000Z
+SUMMARY:WWE NXT
+DTSTART:20270217T010000Z
+DTEND:20270217T030000Z
+DESCRIPTION:Weekly TV\nUsual weekly slot (generated\, not from an official 
+ listing) - check for schedule changes.\nhttps://www.wwe.com/shows/wwenxt
+URL:https://www.wwe.com/shows/wwenxt
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
 UID:wwe-monday-night-raw-75@wrestling-calendar
 DTSTAMP:20261127T000000Z
 SUMMARY:WWE Friday Night SmackDown

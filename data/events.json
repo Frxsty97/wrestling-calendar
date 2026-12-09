@@ -294,6 +294,21 @@
   "hours": 2,
   "first_seen": "2026-12-03"
  },
+ "gen-wwe-nxt-20270216": {
+  "uid": "gen-wwe-nxt-20270216",
+  "promotion": "WWE",
+  "name": "WWE NXT",
+  "kind": "tv",
+  "start": "2027-02-17T01:00:00+00:00",
+  "time_known": true,
+  "tz": "America/New_York",
+  "venue": "",
+  "location": "",
+  "url": "https://www.wwe.com/shows/wwenxt",
+  "generated": true,
+  "hours": 2,
+  "first_seen": "2026-12-09"
+ },
  "wwe-elimination-chamber-newark": {
   "uid": "wwe-elimination-chamber-newark",
   "promotion": "WWE",

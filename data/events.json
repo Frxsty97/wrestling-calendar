@@ -309,6 +309,21 @@
   "hours": 2,
   "first_seen": "2026-12-09"
  },
+ "gen-wwe-nxt-20270223": {
+  "uid": "gen-wwe-nxt-20270223",
+  "promotion": "WWE",
+  "name": "WWE NXT",
+  "kind": "tv",
+  "start": "2027-02-24T01:00:00+00:00",
+  "time_known": true,
+  "tz": "America/New_York",
+  "venue": "",
+  "location": "",
+  "url": "https://www.wwe.com/shows/wwenxt",
+  "generated": true,
+  "hours": 2,
+  "first_seen": "2026-12-16"
+ },
  "wwe-elimination-chamber-newark": {
   "uid": "wwe-elimination-chamber-newark",
   "promotion": "WWE",
@@ -685,6 +700,19 @@
   "location": "Glendale, AZ",
   "url": "https://www.wwe.com/event/royal-rumble-2",
   "first_seen": "2026-11-27"
+ },
+ "wwe-saturday-nights-main-event-orlando": {
+  "uid": "wwe-saturday-nights-main-event-orlando",
+  "promotion": "WWE",
+  "name": "Saturday Night's Main Event Orlando",
+  "kind": "special",
+  "start": "2027-03-07T00:30:00+00:00",
+  "time_known": true,
+  "tz": "America/New_York",
+  "venue": "Kia Center",
+  "location": "Orlando, FL",
+  "url": "https://www.wwe.com/event/saturday-nights-main-event-orlando",
+  "first_seen": "2026-12-16"
  },
  "wwe-smackdown-x-aaa-road-to-rey-de-reyes": {
   "uid": "wwe-smackdown-x-aaa-road-to-rey-de-reyes",

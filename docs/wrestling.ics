@@ -606,6 +606,17 @@ URL:https://www.wwe.com/event/monday-night-raw-96
 CATEGORIES:WWE
 END:VEVENT
 BEGIN:VEVENT
+UID:gen-wwe-nxt-20270223@wrestling-calendar
+DTSTAMP:20261216T000000Z
+SUMMARY:WWE NXT
+DTSTART:20270224T010000Z
+DTEND:20270224T030000Z
+DESCRIPTION:Weekly TV\nUsual weekly slot (generated\, not from an official 
+ listing) - check for schedule changes.\nhttps://www.wwe.com/shows/wwenxt
+URL:https://www.wwe.com/shows/wwenxt
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
 UID:wwe-elimination-chamber-newark@wrestling-calendar
 DTSTAMP:20261130T000000Z
 SUMMARY:WWE Elimination Chamber: Newark
@@ -628,6 +639,19 @@ LOCATION:CFG Bank Arena\, Baltimore\, MD
 DESCRIPTION:Weekly TV\nUsual US broadcast slot.\nhttps://www.wwe.com/event/
  monday-night-raw-97
 URL:https://www.wwe.com/event/monday-night-raw-97
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-saturday-nights-main-event-orlando@wrestling-calendar
+DTSTAMP:20261216T000000Z
+SUMMARY:WWE Saturday Night's Main Event Orlando
+DTSTART:20270307T003000Z
+DTEND:20270307T033000Z
+LOCATION:Kia Center\, Orlando\, FL
+DESCRIPTION:Special event\nWWE's listed time (often when doors open\, so th
+ e show may start a bit later).\nhttps://www.wwe.com/event/saturday-nights-
+ main-event-orlando
+URL:https://www.wwe.com/event/saturday-nights-main-event-orlando
 CATEGORIES:WWE
 END:VEVENT
 BEGIN:VEVENT

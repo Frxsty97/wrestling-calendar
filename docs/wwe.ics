@@ -524,6 +524,17 @@ URL:https://www.wwe.com/event/monday-night-raw-97
 CATEGORIES:WWE
 END:VEVENT
 BEGIN:VEVENT
+UID:gen-wwe-nxt-20270302@wrestling-calendar
+DTSTAMP:20261223T000000Z
+SUMMARY:WWE NXT
+DTSTART:20270303T010000Z
+DTEND:20270303T030000Z
+DESCRIPTION:Weekly TV\nUsual weekly slot (generated\, not from an official 
+ listing) - check for schedule changes.\nhttps://www.wwe.com/shows/wwenxt
+URL:https://www.wwe.com/shows/wwenxt
+CATEGORIES:WWE
+END:VEVENT
+BEGIN:VEVENT
 UID:wwe-saturday-nights-main-event-orlando@wrestling-calendar
 DTSTAMP:20261216T000000Z
 SUMMARY:WWE Saturday Night's Main Event Orlando
